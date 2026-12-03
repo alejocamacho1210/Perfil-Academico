@@ -9,7 +9,6 @@ Soy estudiante de **Técnico en Programación Avanzada en Campuslands**, con enf
 - 🌱 Actualmente fortaleciendo mis conocimientos en Java, Spring Boot, APIs REST y bases de datos
 - 💬 Español nativo · Inglés B2.3
 - 🌐 [Visita mi portafolio web](https://alejocamacho1210.github.io/Portafolio_pagina-web/)
-- 📫 [Mi perfil de GitHub](https://github.com/alejocamacho1210)
 
 ---
 
@@ -94,14 +93,6 @@ También puedes consultar [Proyecto CoWorkHub — examen final](https://github.c
 - **Bases de datos:** MySQL, SQL y persistencia con JDBC.
 - **Web:** HTML y fundamentos de desarrollo frontend.
 - **Metodologías:** fundamentos de Scrum y trabajo colaborativo.
-
----
-
-## 📊 Actividad en GitHub
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=alejocamacho1210&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-
-![Lenguajes más utilizados](https://github-readme-stats.vercel.app/api/top-langs/?username=alejocamacho1210&layout=compact&hide_border=true&theme=transparent)
 
 ---
 

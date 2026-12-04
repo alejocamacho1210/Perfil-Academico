@@ -60,7 +60,6 @@ Soy estudiante de **Técnico en Programación Avanzada en Campuslands**, con enf
 | [Sistema de torneo](https://github.com/alejocamacho1210/reto-torneo-ALEJANDROCAMACHO) | Aplicación de consola para administrar equipos, jugadores, partidos y posiciones. | Java, POO, colecciones |
 | [Configuración de Java](https://github.com/alejocamacho1210/Java-Instalacion-AlejandroCamacho) | Actividad de fundamentos y primeros programas en Java. | Java, JDK |
 
-También puedes consultar [Proyecto CoWorkHub — examen final](https://github.com/alejocamacho1210/Examen-Final-SpringBoot).
 
 ### 🗄️ MySQL y bases de datos
 

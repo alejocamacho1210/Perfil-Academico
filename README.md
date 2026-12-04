@@ -31,7 +31,11 @@ Soy estudiante de **Técnico en Programación Avanzada en Campuslands**, con enf
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
+
+
+**En aprendizaje**
+
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-en_aprendizaje-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 
 **Automatización y herramientas**
 
@@ -49,7 +53,7 @@ Soy estudiante de **Técnico en Programación Avanzada en Campuslands**, con enf
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [CoWorkHub — Proyecto final](https://github.com/alejocamacho1210/Proyecto-Final-SpringBoot) | API REST y aplicación web para administrar espacios de coworking, miembros y reservas. | Java 21, Spring Boot, MySQL, JWT, Thymeleaf, Docker |
+| [CoWorkHub — Proyecto final](https://github.com/alejocamacho1210/Proyecto-Final-SpringBoot) | API REST y aplicación web para administrar espacios de coworking, miembros y reservas. | Java 21, Spring Boot, MySQL, JWT, HTML, CSS, JavaScript, Docker |
 | [CrediYa — Sistema de cobros](https://github.com/alejocamacho1210/Proyecto_CrediYa_AlejandroCamacho) | Aplicación para gestionar clientes, préstamos, pagos y reportes de cartera. | Java 17, MySQL, JDBC, Maven |
 | [Academy Security API](https://github.com/alejocamacho1210/Proyecto-Practica-SpringBoot) | API para administrar estudiantes, cursos y matrículas con autenticación y roles. | Java 21, Spring Boot, MySQL, JWT, Docker |
 | [CRUD de estudiantes](https://github.com/alejocamacho1210/CRUD-Estudiantes-Excepciones-SpringBoot) | API con DTO, validaciones y manejo global de excepciones. | Java 21, Spring Boot, JPA, MySQL |

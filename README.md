@@ -4,7 +4,7 @@
 
 Soy estudiante de **Técnico en Programación Avanzada en Campuslands**, con enfoque en desarrollo backend y construcción de aplicaciones. Me interesa diseñar soluciones que organicen la información, resuelvan necesidades reales y tengan una estructura clara y mantenible.
 
-- 📍 Floridablanca / Bucaramanga, Colombia
+- 📍 Floridablanca, Colombia
 - 🎓 Técnico en Programación Avanzada — en curso
 - 🌱 Actualmente fortaleciendo mis conocimientos en Java, Spring Boot, APIs REST y bases de datos
 - 💬 Español nativo · Inglés B2.3
